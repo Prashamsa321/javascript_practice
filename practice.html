@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="box"> hi</div>
+    <div class="box">prashamsa</div>
+    <div class="box">lamsal</div>
+    <p>Hello</p>
+    <p>heloooooooo</p>
+    <script>
+    
+        const box =document.getElementById("box");
+        console.log(box);
+        box.style.fontSize='80px'
+        box.style.color ='red'
+
+        
+        const classBox =document.getElementsByClassName("box");
+        console.log(classBox[1]);
+        
+        const para =document.getElementsByTagName("p").innerText;
+        console.log(para);
+        
+        const fpara =document.querySelector("p")
+        console.log(fpara);
+        
+        const allPara =document.querySelectorAll("p")
+        console.log(allPara);
+        
+        box.innerHTML ="This is <br> content"
+
+        box.innerText="This is <br> content"
+        
+    </script>
+
+</body>
+</html>

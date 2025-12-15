@@ -42,17 +42,19 @@
     </script> -->
 
     <div class="bg-blue-300 w-100 h-auto mb-4 ml-115 mt-10 p-4" id="showError">
-        <form action="">
+       
             <h2 class="font-bold text-center text-2xl"><u>Sign Up </u></h2>
             First Name: <input type="text" id="FirstName" placeholder="Enter Your First Name"
                 class="border-1  m-2 flex  border-black ">
+                <div id="showError1" class="h-4 p-2 text-red-900"></div>
             Last Name: <input type="text" id="LastName" placeholder="Enter Your Last Name"
                 class="border-1 m-2 flex border-black ">
+                <p id="showError" ></p>
             Age:<input type="number" id="age" placeholder="Enter your Age" class="border-1 m-2 flex border-black">
             Contact Number: <input type="tel" name="Contact Number" placeholder="Enter you number" id="contact"
                 class="border-1 m-2 flex border-black">
 
-        </form>
+
         <p id="Showdatainh1"></p>
         <p id="Showdatainh2"></p>
         <p id="Showdatainh3"></p>
@@ -70,7 +72,8 @@
             const age = document.getElementById("age").value
             const contact = document.getElementById("contact").value
             if (FirstName == "") {
-                document.getElementById("showError").innerHTML = "Please Enter your First Name"
+                document.getElementById("showError1").innerHTML = "Please Enter your First Name"
+                return
             }
             else {
 
@@ -80,7 +83,8 @@
                 // .slice(0, 4)  it is use to slice the words upto 4.
             }
             if (LastName == "") {
-                document.getElementById("showError"), innerHTML = "Please enter your Last Name"
+                document.getElementById("showError2"), innerHTML = "Please enter your Last Name"
+                return
 
 
             } else {
@@ -90,18 +94,19 @@
 
 
             }
-            if (age == "" || age < 0 || age > 80) {
-                document.getElementById("showError").innerHTML = "Enter your valid age"
+            if (age == "" || age < 1 || age > 80) {
+                document.getElementById("showError3").innerHTML = "Enter your valid age"
+                return
 
             } else {
 
                 document.getElementById("Showdatainh3").innerHTML = "Your Age is " + age
                 console.log(age);
 
-
             }
-            if (contact == "" || contact < 9 || contact > 11) {
+            if (contact == "" || contact.length < 9 || contact.length > 11) {
                 document.getElementById("showError").innerHTML = "Enter you valid contact number"
+                return
 
             } else {
 
