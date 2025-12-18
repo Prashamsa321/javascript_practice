@@ -6,18 +6,28 @@
     <title>Document</title>
 </head>
 <body>
+    <div>
+        Today date is  <span id="date"></span>
+    </div>
+    <div>
+        This time is "<span id="time"></span> "
+    </div>
  
     <script>
         function showdate()
         {
             let d = new Date();
-           console.log( d.getFullYear());
-           console.log( d.getMonth());
-           console.log( d.getHours());
-           
-           
+           console.log( "Full Year" , d.getFullYear());
+           console.log( "Months",d.getMonth()+1);
+           console.log("Date" , d.getDate());
+           console.log("Hours" ,d.getHours());
+           console.log("Minutes", d.getMinutes());
+           console.log( "Seconds",d.getSeconds());
+           document.getElementById("date").innerHTML =`${d.getFullYear()} / ${d.getMonth()+1} / ${d.getDate()} `
+           document.getElementById("time").innerHTML=` Hour ${d.getHours()} / Minutes ${d.getMinutes()} /Second ${d.getSeconds()} `
            
         }
+        showdate();
 
     </script>
     

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="box">
+        Click Me
+    </button>
+
+    <script>
+
+        const box = document.getElementById("box")
+        box.addEventListener("click", function()
+        {
+            console.log("This is clicked");
+        })
+        document.addEventListener("dblclick", function () 
+        {
+            alert("click me ");
+            
+        })
+        document.addEventListener("click", function () 
+        {
+            alert("click ");
+            
+        })
+        document.addEventListener("mouseover", function () 
+        {
+            alert("mouseover");
+            
+        })
+        document.addEventListener("keydown", function () 
+        {
+            alert("keydown ");
+            
+        })
+    
+        document.addEventListener("keyup", function () 
+        {
+            alert("keyup ");
+            
+        })
+        document.addEventListener("submit", function () 
+        {
+            alert("submit ");
+            
+        })
+        document.addEventListener("input", function () 
+        {
+            alert("input ");
+            
+        })
+
+    </script>
+    
+</body>
+</html>
